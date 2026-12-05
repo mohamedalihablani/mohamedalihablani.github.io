@@ -1,9 +1,7 @@
-// FXALI Markets – JavaScript minimal.
-// Il ne change aucun style directement : il ajoute ou retire des classes
-// (CSS Best Practices Guide, règle 10).
+
 
 document.addEventListener("DOMContentLoaded", function () {
-  // Menu burger sur mobile
+  
   document.querySelectorAll(".navbar-burger").forEach(function (burger) {
     burger.addEventListener("click", function () {
       var menu = document.getElementById(burger.dataset.target);
@@ -13,7 +11,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // Onglets de niveau (academie.html) : affiche seulement les leçons du niveau choisi
   var tabs = document.querySelectorAll(".level-tabs li");
   tabs.forEach(function (tab) {
     tab.addEventListener("click", function (event) {
@@ -28,7 +25,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   });
 
-  // Fenêtres modales : un bouton avec data-target ouvre, le fond ou la croix ferme
   document.querySelectorAll("[data-target^='modal-']").forEach(function (button) {
     button.addEventListener("click", function () {
       document.getElementById(button.dataset.target).classList.add("is-active");
