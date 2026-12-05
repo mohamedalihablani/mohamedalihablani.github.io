@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FXALI : formation au trading, indicateurs TradingView et communauté.">
+  <title>FXALI – Formation au trading</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar site-nav" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item site-nav__brand" href="index.html">M. Ali Hablani</a>
+        <a role="button" class="navbar-burger" data-target="main-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="main-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Accueil</a>
+          <a class="navbar-item" href="marches.html">Marchés</a>
+          <a class="navbar-item" href="academie.html">Académie</a>
+          <a class="navbar-item is-current" href="fxali.html">FXALI</a>
+          <a class="navbar-item" href="compte.html">Compte</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero hero-intro">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title hero-intro__title">Apprendre à lire le marché avec une méthode claire</h1>
+        <p class="hero-intro__text mb-5">FXALI propose une stratégie de trading documentée, des indicateurs TradingView et une petite communauté pour s'entraîner ensemble.</p>
+        <div class="buttons">
+          <a class="button btn-accent" href="#inscription">Rejoindre la communauté</a>
+          <a class="button btn-light" href="#services">Voir les services</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title">Services</h2>
+        <p class="section-lead">Trois façons de travailler avec moi, selon ton niveau.</p>
+        <div class="columns">
+          <div class="column is-4">
+            <article class="card service-card">
+              <div class="card-content">
+                <h3 class="service-card__title">Formation à la stratégie</h3>
+                <p>Structure de marché, liquidité, entrées et gestion du risque : la méthode que j'utilise moi-même, expliquée pas à pas.</p>
+              </div>
+              <footer class="card-footer"><a class="card-footer-item" href="academie.html">Voir l'académie</a></footer>
+            </article>
+          </div>
+          <div class="column is-4">
+            <article class="card service-card service-card--featured">
+              <div class="card-content">
+                <h3 class="service-card__title">Indicateurs TradingView</h3>
+                <p>Indicateurs Pine Script avec étiquettes BUY/SELL et statistiques de réussite, pour tester une stratégie sur l'historique.</p>
+              </div>
+              <footer class="card-footer"><a class="card-footer-item" href="#inscription">Découvrir les indicateurs</a></footer>
+            </article>
+          </div>
+          <div class="column is-4">
+            <article class="card service-card">
+              <div class="card-content">
+                <h3 class="service-card__title">Communauté</h3>
+                <p>Un petit groupe pour partager ses analyses, corriger ses erreurs et progresser avec un retour régulier.</p>
+              </div>
+              <footer class="card-footer"><a class="card-footer-item" href="#inscription">Rejoindre le groupe</a></footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inscription" class="section--alt">
+      <div class="container">
+        <h2 class="section-title">Rejoindre FXALI</h2>
+        <p class="section-lead">Choisis un service et laisse-moi tes coordonnées : je te réponds par email.</p>
+        <form class="box" action="mailto:smoothsitefind@gmail.com" method="post" enctype="text/plain">
+          <div class="field">
+            <label class="label" for="contact-name">Nom</label>
+            <div class="control"><input id="contact-name" class="input" type="text" name="nom" placeholder="Ton nom" required></div>
+          </div>
+          <div class="field">
+            <label class="label" for="contact-email">Email</label>
+            <div class="control"><input id="contact-email" class="input" type="email" name="email" placeholder="toi@exemple.com" required></div>
+          </div>
+          <div class="field">
+            <label class="label" for="contact-service">Service</label>
+            <div class="control">
+              <div class="select is-fullwidth">
+                <select id="contact-service" name="service">
+                  <option>Formation à la stratégie</option>
+                  <option>Indicateurs TradingView</option>
+                  <option>Communauté</option>
+                </select>
+              </div>
+            </div>
+          </div>
+          <div class="field">
+            <label class="label" for="contact-message">Message</label>
+            <div class="control"><textarea id="contact-message" class="textarea" name="message" placeholder="Ton niveau, tes questions..."></textarea></div>
+          </div>
+          <button class="button btn-accent" type="submit">Envoyer la demande</button>
+        </form>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <aside class="risk-note">Avertissement : le trading comporte un risque de perte en capital. Les contenus FXALI sont éducatifs et ne constituent pas un conseil en investissement. Aucun résultat n'est garanti.</aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="has-text-centered">© 2026 Mohamed Ali Hablani – FSEG Nabeul, Tunisie</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

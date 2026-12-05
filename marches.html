@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FXALI Markets : tableau de bord pédagogique des marchés forex, or, indices et crypto.">
+  <title>Marchés – FXALI Markets</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar site-nav" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item site-nav__brand" href="index.html">M. Ali Hablani</a>
+        <a role="button" class="navbar-burger" data-target="main-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="main-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Accueil</a>
+          <a class="navbar-item is-current" href="marches.html">Marchés</a>
+          <a class="navbar-item" href="academie.html">Académie</a>
+          <a class="navbar-item" href="fxali.html">FXALI</a>
+          <a class="navbar-item" href="compte.html">Compte</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero is-small hero-intro">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title hero-intro__title">Tableau de bord des marchés</h1>
+        <p class="hero-intro__text">Les six marchés que j'analyse chaque semaine, les sessions de trading et les annonces économiques à surveiller. Données fictives figées au 5 décembre 2026, pour l'apprentissage.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h2 class="section-title">Aperçu</h2>
+        <div class="columns is-multiline">
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="market-card market-card--up">
+              <p class="market-card__symbol">EUR/USD</p>
+              <p class="market-card__name">Euro / Dollar américain</p>
+              <p class="market-card__price">1.0874</p>
+              <p class="market-card__change">+0.32 %</p>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="market-card market-card--down">
+              <p class="market-card__symbol">GBP/USD</p>
+              <p class="market-card__name">Livre sterling / Dollar américain</p>
+              <p class="market-card__price">1.2611</p>
+              <p class="market-card__change">-0.18 %</p>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="market-card market-card--up">
+              <p class="market-card__symbol">XAU/USD</p>
+              <p class="market-card__name">Or / Dollar américain</p>
+              <p class="market-card__price">2 655.40</p>
+              <p class="market-card__change">+0.91 %</p>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="market-card market-card--down">
+              <p class="market-card__symbol">US30</p>
+              <p class="market-card__name">Dow Jones Industrial Average</p>
+              <p class="market-card__price">44 120</p>
+              <p class="market-card__change">-0.27 %</p>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="market-card market-card--up">
+              <p class="market-card__symbol">BTC/USD</p>
+              <p class="market-card__name">Bitcoin / Dollar américain</p>
+              <p class="market-card__price">97 450</p>
+              <p class="market-card__change">+2.14 %</p>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="market-card market-card--down">
+              <p class="market-card__symbol">ETH/USD</p>
+              <p class="market-card__name">Ethereum / Dollar américain</p>
+              <p class="market-card__price">3 610</p>
+              <p class="market-card__change">-1.05 %</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="watchlist" class="section--alt">
+      <div class="container">
+        <h2 class="section-title">Watchlist de la semaine</h2>
+        <p class="section-lead">Les niveaux que je surveille et le biais de mon analyse. Un biais n'est pas un signal d'achat ou de vente.</p>
+        <div class="table-container">
+          <table class="table is-striped is-hoverable is-fullwidth market-table">
+            <thead>
+              <tr>
+                <th scope="col">Marché</th>
+                <th scope="col" class="is-number">Support</th>
+                <th scope="col" class="is-number">Résistance</th>
+                <th scope="col">Tendance H4</th>
+                <th scope="col">Biais</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>EUR/USD</td><td class="is-number">1.0820</td><td class="is-number">1.0950</td><td data-trend="up">Haussière</td><td>Attendre un retour sur le support</td></tr>
+              <tr><td>GBP/USD</td><td class="is-number">1.2540</td><td class="is-number">1.2700</td><td data-trend="down">Baissière</td><td>Neutre avant l'annonce de la BoE</td></tr>
+              <tr><td>XAU/USD</td><td class="is-number">2 610</td><td class="is-number">2 690</td><td data-trend="up">Haussière</td><td>Liquidité au-dessus de 2 690</td></tr>
+              <tr><td>US30</td><td class="is-number">43 800</td><td class="is-number">44 500</td><td data-trend="down">Baissière</td><td>Range, pas de position</td></tr>
+              <tr><td>BTC/USD</td><td class="is-number">94 000</td><td class="is-number">100 000</td><td data-trend="up">Haussière</td><td>Surveiller la cassure de 100 000</td></tr>
+              <tr><td>ETH/USD</td><td class="is-number">3 450</td><td class="is-number">3 800</td><td data-trend="down">Baissière</td><td>Attendre une structure claire</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <h2 class="section-title">Sessions de trading</h2>
+        <p class="section-lead">Horaires en heure de Tunisie (UTC+1). Le chevauchement Londres – New York, de 14 h à 18 h, est le moment le plus actif.</p>
+        <div class="columns">
+          <div class="column is-4">
+            <article class="session-box">
+              <p class="session-box__city">Tokyo</p>
+              <p class="session-box__hours">01:00 – 10:00</p>
+              <p>Volume calme, utile pour marquer les plus hauts et plus bas.</p>
+            </article>
+          </div>
+          <div class="column is-4">
+            <article class="session-box">
+              <p class="session-box__city">Londres</p>
+              <p class="session-box__hours">09:00 – 18:00</p>
+              <p>Forte volatilité sur l'euro, la livre et l'or.</p>
+            </article>
+          </div>
+          <div class="column is-4">
+            <article class="session-box">
+              <p class="session-box__city">New York</p>
+              <p class="session-box__hours">14:00 – 23:00</p>
+              <p>Annonces américaines, indices et crypto très actifs.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--alt">
+      <div class="container">
+        <h2 class="section-title">Calendrier économique</h2>
+        <p class="section-lead">Les annonces de la semaine du 7 au 11 décembre 2026 (exemple pédagogique).</p>
+        <div class="table-container">
+          <table class="table is-fullwidth is-hoverable market-table">
+            <thead>
+              <tr><th scope="col">Jour</th><th scope="col">Heure</th><th scope="col">Devise</th><th scope="col">Annonce</th><th scope="col">Impact</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Mardi</td><td>11:00</td><td>EUR</td><td>Indice ZEW du sentiment économique</td><td><span class="tag impact-tag--medium">Moyen</span></td></tr>
+              <tr><td>Mercredi</td><td>14:30</td><td>USD</td><td>Indice des prix à la consommation (CPI)</td><td><span class="tag impact-tag--high">Fort</span></td></tr>
+              <tr><td>Jeudi</td><td>13:00</td><td>GBP</td><td>Décision de taux de la Banque d'Angleterre</td><td><span class="tag impact-tag--high">Fort</span></td></tr>
+              <tr><td>Vendredi</td><td>14:30</td><td>USD</td><td>Ventes au détail</td><td><span class="tag impact-tag--medium">Moyen</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="buttons mt-5">
+          <a class="button btn-accent" href="academie.html">Apprendre à lire ces données</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <aside class="risk-note">Avertissement : le trading comporte un risque de perte en capital. Les données de cette page sont fictives et ont un but éducatif. Elles ne constituent pas un conseil en investissement.</aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="has-text-centered">© 2026 Mohamed Ali Hablani – FXALI Markets – FSEG Nabeul, Tunisie</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

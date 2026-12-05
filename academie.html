@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Académie FXALI : 6 leçons pour apprendre la structure de marché, la liquidité et la gestion du risque.">
+  <title>Académie – FXALI Markets</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar site-nav" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item site-nav__brand" href="index.html">M. Ali Hablani</a>
+        <a role="button" class="navbar-burger" data-target="main-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="main-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Accueil</a>
+          <a class="navbar-item" href="marches.html">Marchés</a>
+          <a class="navbar-item is-current" href="academie.html">Académie</a>
+          <a class="navbar-item" href="fxali.html">FXALI</a>
+          <a class="navbar-item" href="compte.html">Compte</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero hero-intro">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title hero-intro__title">Académie FXALI</h1>
+        <p class="hero-intro__text mb-5">Six leçons courtes, de la lecture d'un graphique à la gestion du risque. Chaque leçon tient en 15 minutes et se termine par un exercice sur TradingView.</p>
+        <p class="has-text-white mb-2">Ta progression : 2 leçons sur 6 terminées (exemple)</p>
+        <progress class="progress is-warning" value="2" max="6" aria-label="2 leçons sur 6 terminées">2 sur 6</progress>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <h2 class="section-title">Les leçons</h2>
+        <div class="tabs level-tabs">
+          <ul>
+            <li class="is-active" data-level="tous"><a href="#">Toutes</a></li>
+            <li data-level="debutant"><a href="#">Débutant</a></li>
+            <li data-level="intermediaire"><a href="#">Intermédiaire</a></li>
+            <li data-level="avance"><a href="#">Avancé</a></li>
+          </ul>
+        </div>
+
+        <div class="columns is-multiline">
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card lesson-card" data-level="debutant">
+              <div class="card-content">
+                <span class="lesson-card__level lesson-card__level--debutant">Débutant</span>
+                <p class="has-text-grey">Leçon 1</p>
+                <h3 class="lesson-card__title">Structure de marché</h3>
+                <p>Reconnaître une tendance avec les plus hauts et plus bas successifs.</p>
+                <p class="lesson-card__meta">15 min · 1 exercice</p>
+              </div>
+              <footer class="card-footer"><button class="card-footer-item button is-white" data-target="modal-lecon-1">Voir la leçon</button></footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card lesson-card" data-level="debutant">
+              <div class="card-content">
+                <span class="lesson-card__level lesson-card__level--debutant">Débutant</span>
+                <p class="has-text-grey">Leçon 2</p>
+                <h3 class="lesson-card__title">Gestion du risque</h3>
+                <p>Calculer la taille de position pour ne risquer que 1 % du capital.</p>
+                <p class="lesson-card__meta">15 min · 1 exercice</p>
+              </div>
+              <footer class="card-footer"><button class="card-footer-item button is-white" data-target="modal-lecon-2">Voir la leçon</button></footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card lesson-card" data-level="intermediaire">
+              <div class="card-content">
+                <span class="lesson-card__level lesson-card__level--intermediaire">Intermédiaire</span>
+                <p class="has-text-grey">Leçon 3</p>
+                <h3 class="lesson-card__title">La liquidité</h3>
+                <p>Repérer les zones où les ordres stop sont accumulés.</p>
+                <p class="lesson-card__meta">15 min · 1 exercice</p>
+              </div>
+              <footer class="card-footer"><button class="card-footer-item button is-white" data-target="modal-lecon-3">Voir la leçon</button></footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card lesson-card" data-level="intermediaire">
+              <div class="card-content">
+                <span class="lesson-card__level lesson-card__level--intermediaire">Intermédiaire</span>
+                <p class="has-text-grey">Leçon 4</p>
+                <h3 class="lesson-card__title">Sweep et BOS</h3>
+                <p>Comprendre la prise de liquidité suivie d'une cassure de structure.</p>
+                <p class="lesson-card__meta">15 min · 1 exercice</p>
+              </div>
+              <footer class="card-footer"><button class="card-footer-item button is-white" data-target="modal-lecon-4">Voir la leçon</button></footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card lesson-card" data-level="avance">
+              <div class="card-content">
+                <span class="lesson-card__level lesson-card__level--avance">Avancé</span>
+                <p class="has-text-grey">Leçon 5</p>
+                <h3 class="lesson-card__title">Fair Value Gap (FVG)</h3>
+                <p>Identifier les déséquilibres de prix et les zones de retour probables.</p>
+                <p class="lesson-card__meta">15 min · 1 exercice</p>
+              </div>
+              <footer class="card-footer"><button class="card-footer-item button is-white" data-target="modal-lecon-5">Voir la leçon</button></footer>
+            </article>
+          </div>
+          <div class="column is-6-tablet is-4-desktop">
+            <article class="card lesson-card" data-level="avance">
+              <div class="card-content">
+                <span class="lesson-card__level lesson-card__level--avance">Avancé</span>
+                <p class="has-text-grey">Leçon 6</p>
+                <h3 class="lesson-card__title">Psychologie du trader</h3>
+                <p>Tenir un journal de trading et respecter son plan après une perte.</p>
+                <p class="lesson-card__meta">15 min · 1 exercice</p>
+              </div>
+              <footer class="card-footer"><button class="card-footer-item button is-white" data-target="modal-lecon-6">Voir la leçon</button></footer>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--alt">
+      <div class="container">
+        <h2 class="section-title">Questions fréquentes</h2>
+        <div class="columns">
+          <div class="column is-4">
+            <article class="message is-dark">
+              <div class="message-header"><p>Faut-il de l'argent pour commencer ?</p></div>
+              <div class="message-body">Non. Tous les exercices se font sur un compte démo gratuit TradingView.</div>
+            </article>
+          </div>
+          <div class="column is-4">
+            <article class="message is-dark">
+              <div class="message-header"><p>Dans quel ordre suivre les leçons ?</p></div>
+              <div class="message-body">Dans l'ordre de 1 à 6 : chaque leçon utilise les notions de la précédente.</div>
+            </article>
+          </div>
+          <div class="column is-4">
+            <article class="message is-dark">
+              <div class="message-header"><p>Les leçons garantissent-elles des gains ?</p></div>
+              <div class="message-body">Non. Elles apprennent une méthode d'analyse. Le résultat dépend du marché et de la discipline de chacun.</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <aside class="risk-note">Avertissement : le trading comporte un risque de perte en capital. Les leçons FXALI sont éducatives et ne constituent pas un conseil en investissement.</aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Fenêtres de détail des leçons (Bulma modal) -->
+  <div id="modal-lecon-1" class="modal lesson-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card lesson-modal__card">
+      <header class="modal-card-head lesson-modal__head"><p class="modal-card-title">Leçon 1 : Structure de marché</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <p>Une tendance haussière forme des plus hauts et des plus bas de plus en plus élevés. Une tendance baissière fait l'inverse.</p>
+        <ul><li>Marquer les 4 derniers sommets et creux sur H4</li><li>Nommer la tendance : haussière, baissière ou range</li><li>Exercice : faire la même chose sur EUR/USD et XAU/USD</li></ul>
+      </section>
+      <footer class="modal-card-foot"><button class="button btn-accent" data-close>J'ai compris</button></footer>
+    </div>
+  </div>
+  <div id="modal-lecon-2" class="modal lesson-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card lesson-modal__card">
+      <header class="modal-card-head lesson-modal__head"><p class="modal-card-title">Leçon 2 : Gestion du risque</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <p>Le risque par trade se fixe avant l'entrée. Avec un capital de 1 000 $ et un risque de 1 %, la perte maximale est de 10 $.</p>
+        <ul><li>Placer le stop sous le dernier creux protégé</li><li>Calculer la taille de position à partir de la distance du stop</li><li>Viser un rapport gain/risque d'au moins 2</li></ul>
+      </section>
+      <footer class="modal-card-foot"><button class="button btn-accent" data-close>J'ai compris</button></footer>
+    </div>
+  </div>
+  <div id="modal-lecon-3" class="modal lesson-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card lesson-modal__card">
+      <header class="modal-card-head lesson-modal__head"><p class="modal-card-title">Leçon 3 : La liquidité</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <p>Les ordres stop s'accumulent au-dessus des sommets égaux et sous les creux égaux. Le prix va souvent chercher ces zones.</p>
+        <ul><li>Repérer les sommets et creux égaux</li><li>Marquer le plus haut et le plus bas de la veille</li><li>Exercice : trouver 3 zones de liquidité sur GBP/USD</li></ul>
+      </section>
+      <footer class="modal-card-foot"><button class="button btn-accent" data-close>J'ai compris</button></footer>
+    </div>
+  </div>
+  <div id="modal-lecon-4" class="modal lesson-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card lesson-modal__card">
+      <header class="modal-card-head lesson-modal__head"><p class="modal-card-title">Leçon 4 : Sweep et BOS</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <p>Un sweep prend la liquidité d'un sommet ou d'un creux, puis le prix repart dans l'autre sens et casse la structure (BOS).</p>
+        <ul><li>Attendre la mèche qui dépasse le niveau puis se referme</li><li>Confirmer par une clôture au-delà du dernier point de structure</li><li>Exercice : retrouver 2 exemples sur l'or</li></ul>
+      </section>
+      <footer class="modal-card-foot"><button class="button btn-accent" data-close>J'ai compris</button></footer>
+    </div>
+  </div>
+  <div id="modal-lecon-5" class="modal lesson-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card lesson-modal__card">
+      <header class="modal-card-head lesson-modal__head"><p class="modal-card-title">Leçon 5 : Fair Value Gap</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <p>Un FVG est un écart entre la mèche de la bougie 1 et celle de la bougie 3, laissé par un mouvement rapide.</p>
+        <ul><li>Dessiner le rectangle entre les deux mèches</li><li>Attendre un retour du prix dans la zone</li><li>Exercice : combiner Sweep + BOS + FVG sur BTC/USD</li></ul>
+      </section>
+      <footer class="modal-card-foot"><button class="button btn-accent" data-close>J'ai compris</button></footer>
+    </div>
+  </div>
+  <div id="modal-lecon-6" class="modal lesson-modal">
+    <div class="modal-background"></div>
+    <div class="modal-card lesson-modal__card">
+      <header class="modal-card-head lesson-modal__head"><p class="modal-card-title">Leçon 6 : Psychologie du trader</p><button class="delete" aria-label="Fermer"></button></header>
+      <section class="modal-card-body content">
+        <p>La plupart des pertes viennent du non-respect du plan. Le journal de trading rend ces erreurs visibles.</p>
+        <ul><li>Noter chaque trade : raison, entrée, stop, résultat, émotion</li><li>S'arrêter après 2 pertes dans la journée</li><li>Exercice : relire son journal chaque dimanche</li></ul>
+      </section>
+      <footer class="modal-card-foot"><button class="button btn-accent" data-close>J'ai compris</button></footer>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p class="has-text-centered">© 2026 Mohamed Ali Hablani – FXALI Markets – FSEG Nabeul, Tunisie</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

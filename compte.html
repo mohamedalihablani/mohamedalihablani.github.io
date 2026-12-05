@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Espace compte FXALI Markets : connexion et inscription à l'académie.">
+  <title>Compte – FXALI Markets</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar site-nav" aria-label="Navigation principale">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item site-nav__brand" href="index.html">M. Ali Hablani</a>
+        <a role="button" class="navbar-burger" data-target="main-menu" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </a>
+      </div>
+      <div id="main-menu" class="navbar-menu">
+        <div class="navbar-end">
+          <a class="navbar-item" href="index.html">Accueil</a>
+          <a class="navbar-item" href="marches.html">Marchés</a>
+          <a class="navbar-item" href="academie.html">Académie</a>
+          <a class="navbar-item" href="fxali.html">FXALI</a>
+          <a class="navbar-item is-current" href="compte.html">Compte</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero is-small hero-intro">
+    <div class="hero-body">
+      <div class="container">
+        <h1 class="title hero-intro__title">Mon compte</h1>
+        <p class="hero-intro__text">Connecte-toi pour suivre ta progression dans l'académie, ou crée un compte gratuit. Page de démonstration : aucun compte réel n'est créé.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="columns">
+          <div class="column is-5">
+            <form class="box account-box" action="#" method="post">
+              <h2 class="account-box__title">Connexion</h2>
+              <div class="field">
+                <label class="label" for="login-email">Email</label>
+                <div class="control has-icons-left">
+                  <input id="login-email" class="input" type="email" name="email" placeholder="toi@exemple.com" autocomplete="email" required>
+                  <span class="icon is-small is-left" aria-hidden="true">@</span>
+                </div>
+              </div>
+              <div class="field">
+                <label class="label" for="login-password">Mot de passe</label>
+                <div class="control">
+                  <input id="login-password" class="input" type="password" name="password" autocomplete="current-password" required>
+                </div>
+              </div>
+              <div class="field">
+                <label class="checkbox"><input type="checkbox" name="remember"> Se souvenir de moi</label>
+              </div>
+              <button class="button btn-accent is-fullwidth" type="submit">Se connecter</button>
+              <p class="mt-3 has-text-centered"><a href="#">Mot de passe oublié ?</a></p>
+            </form>
+          </div>
+
+          <div class="column is-7">
+            <form class="box account-box" action="#" method="post">
+              <h2 class="account-box__title">Créer un compte</h2>
+              <div class="columns">
+                <div class="column">
+                  <div class="field">
+                    <label class="label" for="signup-firstname">Prénom</label>
+                    <div class="control"><input id="signup-firstname" class="input" type="text" name="prenom" autocomplete="given-name" required></div>
+                  </div>
+                </div>
+                <div class="column">
+                  <div class="field">
+                    <label class="label" for="signup-lastname">Nom</label>
+                    <div class="control"><input id="signup-lastname" class="input" type="text" name="nom" autocomplete="family-name" required></div>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label class="label" for="signup-email">Email</label>
+                <div class="control has-icons-left">
+                  <input id="signup-email" class="input" type="email" name="email" placeholder="toi@exemple.com" autocomplete="email" required>
+                  <span class="icon is-small is-left" aria-hidden="true">@</span>
+                </div>
+              </div>
+              <div class="field">
+                <label class="label" for="signup-password">Mot de passe</label>
+                <div class="control"><input id="signup-password" class="input" type="password" name="password" minlength="8" autocomplete="new-password" required></div>
+                <p class="help">8 caractères minimum.</p>
+              </div>
+              <div class="field">
+                <label class="label" for="signup-level">Ton niveau</label>
+                <div class="control">
+                  <div class="select is-fullwidth">
+                    <select id="signup-level" name="niveau">
+                      <option>Débutant : je n'ai jamais tradé</option>
+                      <option>Intermédiaire : je trade en démo</option>
+                      <option>Confirmé : je trade en réel</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label class="checkbox"><input type="checkbox" name="risque" required> J'ai lu l'avertissement : le trading comporte un risque de perte en capital.</label>
+              </div>
+              <button class="button btn-accent is-fullwidth" type="submit">Créer mon compte</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section--alt">
+      <div class="container">
+        <aside class="risk-note">Avertissement : le trading comporte un risque de perte en capital. Les contenus FXALI sont éducatifs et ne constituent pas un conseil en investissement.</aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="has-text-centered">© 2026 Mohamed Ali Hablani – FXALI Markets – FSEG Nabeul, Tunisie</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

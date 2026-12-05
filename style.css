@@ -1,0 +1,244 @@
+/* ==========================================================
+   FXALI Markets – Mohamed Ali Hablani
+   Feuille externe chargée APRÈS Bulma (Ch1 : cascade).
+   Organisation (CSS Best Practices Guide, règle 4) :
+   1. Variables  2. Base  3. Layout  4. Composants
+   5. États (pseudo-classes)  6. Responsive (mobile first)
+   Aucun style inline, aucun !important. Classes en BEM.
+   ========================================================== */
+
+/* ---------- 1. Variables (guide règle 13) ---------- */
+:root {
+  --color-navy: #14213d;
+  --color-navy-light: #1f3159;
+  --color-gold: #e09f1f;
+  --color-gold-dark: #a86f00;
+  --color-up: #2e9e6b;
+  --color-down: #d64545;
+  --color-cream: #f6f4ef;
+  --color-line: #dcd8cd;
+  --color-muted: #3d4a66;
+  --font-title: "Bricolage Grotesque", "Segoe UI", sans-serif;
+  --font-text: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-price: "Consolas", "Courier New", monospace;   /* Ch3 : famille monospace */
+  --radius: 0.5rem;
+  --space: 1.5rem;
+}
+
+/* ---------- 2. Base ---------- */
+* { box-sizing: border-box; }                           /* Ch4 / Ch5 */
+
+/* Ch1 : héritage – police et couleur transmises à tous les enfants */
+body {
+  font-family: var(--font-text);
+  color: var(--color-navy);
+  background-color: var(--color-cream);
+  line-height: 1.6;
+}
+
+/* Ch2 : plusieurs catégories de balises */
+h1, h2, h3, h4,
+.title, .section-title { font-family: var(--font-title); }
+
+/* ---------- 3. Layout ---------- */
+main section { padding: 4rem var(--space); }            /* balises imbriquées */
+.section--alt { background-color: #ffffff; }
+.section-title { font-size: 2rem; margin-bottom: var(--space); }
+p.section-lead { max-width: 60ch; color: var(--color-muted); margin-bottom: 2rem; }
+
+/* ---------- 4. Composants ---------- */
+
+/* Navbar */
+.site-nav { background-color: var(--color-navy); }
+.site-nav .navbar-item,
+.site-nav .navbar-burger { color: #ffffff; }
+.site-nav .navbar-menu { background-color: var(--color-navy); box-shadow: none; }
+.site-nav__brand { font: 800 1.25rem var(--font-title); }  /* raccourci font */
+.site-nav .navbar-item.is-current { color: var(--color-gold); }
+
+/* Hero */
+.hero-intro { background-color: var(--color-navy); color: #ffffff; }
+.hero-intro__title {
+  font-size: 2.4rem;
+  line-height: 1.1;
+  color: #ffffff;
+  text-shadow: 2px 2px rgba(0, 0, 0, 0.35);              /* Ch3 : text-shadow + rgba */
+}
+.hero-intro__text { max-width: 52ch; color: #d5dbe8; font-size: 1.15rem; }
+
+/* Boutons (élément + classe, Ch2) */
+a.btn-accent, button.btn-accent {
+  background-color: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-navy);
+  font-weight: 700;
+}
+a.btn-light { background-color: transparent; border-color: #ffffff; color: #ffffff; }
+
+/* Avatar portfolio */
+.avatar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 9rem;
+  height: 9rem;
+  border: 4px solid var(--color-gold);
+  border-radius: 50%;
+  font: 800 3rem var(--font-title);
+  color: var(--color-gold);
+}
+
+/* Timeline */
+.timeline { border-left: 3px solid var(--color-gold); padding-left: var(--space); }
+.timeline > .timeline__item { margin-bottom: 1.75rem; }  /* enfant direct */
+.timeline article p { margin-bottom: 0; }
+.timeline__period { font-weight: 700; color: var(--color-gold-dark); }
+.timeline__period::after { content: " :"; }
+.timeline__title { font-size: 1.15rem; margin-bottom: 0.2rem; }
+
+/* Tags compétences */
+.skill-group__title { font-size: 1.05rem; margin-bottom: 0.6rem; }
+.skill-tag { background-color: var(--color-cream); border: 1px solid var(--color-line); color: var(--color-navy); }
+
+/* Cartes génériques (plusieurs classes sur un élément, Ch2) */
+.project-card, .service-card, .lesson-card {
+  height: 100%;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  box-shadow: none;
+  background-color: #ffffff;
+}
+.project-card--featured, .service-card--featured { border: 2px solid var(--color-gold); }
+.project-card__title, .service-card__title, .lesson-card__title { font-size: 1.25rem; margin-bottom: 0.5rem; }
+.project-card__tags { margin-top: 1rem; }
+
+/* Carte de marché (dashboard) */
+.market-card {
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid var(--color-line);
+  border-left: 5px solid var(--color-line);
+  border-radius: var(--radius);
+  background-color: #ffffff;
+}
+.market-card__symbol { font: 700 1.1rem var(--font-title); }
+.market-card__name { font-size: 0.9rem; color: var(--color-muted); }
+.market-card__price {
+  margin-top: 0.5rem;
+  font: 700 1.6rem var(--font-price);
+  letter-spacing: 0.02em;
+}
+.market-card__change { font-family: var(--font-price); font-weight: 700; }
+.market-card--up { border-left-color: var(--color-up); }
+.market-card--down { border-left-color: var(--color-down); }
+.market-card--up .market-card__change { color: var(--color-up); }
+.market-card--down .market-card__change { color: var(--color-down); }
+/* Ch2 : pseudo-élément ::before pour la flèche de tendance */
+.market-card--up .market-card__change::before { content: "▲ "; }
+.market-card--down .market-card__change::before { content: "▼ "; }
+
+/* Tableau watchlist */
+.market-table th, .market-table td { vertical-align: middle; }
+.market-table .is-number { text-align: right; font-family: var(--font-price); }  /* Ch3 : alignement */
+/* Ch2 : sélecteur d'attribut */
+.market-table td[data-trend="up"] { color: var(--color-up); font-weight: 700; }
+.market-table td[data-trend="down"] { color: var(--color-down); font-weight: 700; }
+
+/* Sessions de marché */
+.session-box {
+  height: 100%;
+  padding: var(--space);
+  border-radius: var(--radius);
+  background-color: var(--color-navy);
+  color: #ffffff;
+  text-align: center;
+}
+.session-box__city { font: 700 1.3rem var(--font-title); color: var(--color-gold); }
+.session-box__hours { font-family: var(--font-price); font-size: 1.2rem; }
+
+/* Calendrier économique */
+.impact-tag--high { background-color: var(--color-down); color: #ffffff; }
+.impact-tag--medium { background-color: var(--color-gold); color: var(--color-navy); }
+
+/* Cartes de leçon : badge en position absolue (Ch4) */
+.lesson-card { position: relative; }
+.lesson-card__level {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: 0.15rem 0.6rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.lesson-card__level--debutant { background-color: #e5f4e4; color: #1d6b45; }
+.lesson-card__level--intermediaire { background-color: #f9eeda; color: #7a5200; }
+.lesson-card__level--avance { background-color: #fbebeb; color: #9b2c2c; }
+.lesson-card__meta { margin-top: 1rem; font-size: 0.9rem; color: var(--color-muted); }
+
+.level-tabs li.is-active a { border-bottom-color: var(--color-gold); color: var(--color-navy); }
+
+/* Fenêtre de détail */
+.lesson-modal__card { border-radius: var(--radius); }
+.lesson-modal__head { background-color: var(--color-navy); }
+.lesson-modal__head .modal-card-title { color: #ffffff; font-family: var(--font-title); }
+.lesson-modal ul { list-style: square; margin-left: 1.25rem; }  /* Ch3 : style des listes */
+
+/* Formulaires compte */
+.account-box { height: 100%; border-top: 4px solid var(--color-gold); }
+.account-box__title { font-size: 1.4rem; margin-bottom: 1rem; }
+/* Ch2 : sélecteurs d'attribut sur les champs */
+input[type="email"], input[type="password"], input[type="text"] { border-color: var(--color-line); }
+button[type="submit"] { cursor: pointer; }
+
+/* Avertissement de risque */
+.risk-note {
+  padding: 1rem 1.25rem;
+  border-left: 4px solid var(--color-gold);
+  background-color: #ffffff;
+  color: var(--color-muted);
+}
+.risk-note::first-line { font-weight: 700; }            /* Ch2 : pseudo-élément */
+
+/* Pied de page */
+.site-footer { padding: 2rem var(--space); background-color: var(--color-navy); color: #c9d1e2; }
+
+/* Titre de section décoré */
+.section-title::before { content: "– "; color: var(--color-gold); }
+
+/* Lettrine sur la présentation */
+.about::first-letter {
+  float: left;
+  padding-right: 0.4rem;
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-gold);
+}
+
+/* Un seul id stylé dans le site (Ch2 + guide règle 5) */
+#watchlist { scroll-margin-top: 4rem; }
+
+/* ---------- 5. États (pseudo-classes, Ch2) ---------- */
+.site-nav .navbar-item:hover { background-color: var(--color-navy-light); color: var(--color-gold); }
+.card:hover, .market-card:hover, .lesson-card:hover {
+  border-color: var(--color-gold);
+  box-shadow: 0 0.5rem 1.25rem rgba(20, 33, 61, 0.12);   /* Ch4 : box-shadow */
+}
+a.btn-accent:hover, button.btn-accent:hover { background-color: var(--color-gold-dark); color: #ffffff; }
+a.btn-light:hover { background-color: #ffffff; color: var(--color-navy); }
+.input:focus, .select select:focus { border-color: var(--color-gold); box-shadow: 0 0 0 0.125em rgba(224, 159, 31, 0.25); }
+
+.contact-box a:link { color: var(--color-gold-dark); font-weight: 700; }
+.contact-box a:visited { color: #6b4a00; }
+.contact-box a:hover { color: var(--color-navy); text-decoration: underline; }
+.contact-box a:active { color: var(--color-gold); }
+a[href^="mailto"] { word-break: break-all; }
+
+/* ---------- 6. Responsive : mobile first (Ch5) ---------- */
+@media screen and (min-width: 769px) {
+  .hero-intro__title { font-size: 3.4rem; }
+  .section-title { font-size: 2.4rem; }
+}
